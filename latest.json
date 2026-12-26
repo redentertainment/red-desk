@@ -1,0 +1,27 @@
+{
+ "reddesk": 1,
+ "releases": [
+  {
+   "version": "1.3",
+   "major": false,
+   "engine": 3,
+   "notes": [
+    "Updates are found and installed from inside the app."
+   ],
+   "update": {
+    "file": "updates/1.3.json",
+    "sha256": "b6c0aaf4100b9396cdff398bd5d19b7cd9b9015b11bf0798b61d66d6480a6fb8"
+   },
+   "app": {
+    "darwin": {
+     "file": "app/RED-Desk-Mac-1.3.zip",
+     "sha256": "27e0ccb191fae6782d782562b52a8d7864031cc140c049cf4cc89b27bc48a75e"
+    },
+    "windows": {
+     "file": "app/RED-Desk-Windows-1.3.zip",
+     "sha256": "283d89726a9934fa39bc2f648fe47cffb78b7a70bc5212b2b1717317ddd97c47"
+    }
+   }
+  }
+ ]
+}
